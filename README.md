@@ -8,7 +8,7 @@
 
 **Ціль проєкту — повний українізатор системи:** усе, що видно на екрані, має бути українською. Зараз перекладено **34 частини системи плюс шістнадцять електронних довідників**, робота триває.
 
-Українізатор системи доступний і в **[3DS UA Hub](https://3ds-ua-hub.bolgar-maxym.workers.dev/3ds)** — каталозі українізаторів для Nintendo 3DS.
+Українізатор системи доступний і в **[3DS UA Hub — українізатори ігор для Nintendo 3DS](https://3ds.uagamehub.com/)**: каталозі, з якого переклади ставляться прямо на консоль.
 
 [Українською](#що-вже-українською) · [In English](#in-english)
 
@@ -180,7 +180,7 @@ Nothing in the console's system files is modified — it all lives on the SD car
 
 **The goal is a complete Ukrainian localisation** of everything visible on screen. **34 parts of the system plus sixteen electronic manuals** are done so far; work continues.
 
-The system translation is also listed on **[3DS UA Hub](https://3ds-ua-hub.bolgar-maxym.workers.dev/3ds)** — a catalogue of Ukrainian translations for the Nintendo 3DS.
+The system translation is also listed on **[3DS UA Hub](https://3ds.uagamehub.com/)** — a catalogue of Ukrainian translations for the Nintendo 3DS.
 
 ### Already in Ukrainian
 
