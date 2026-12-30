@@ -49,11 +49,13 @@
 
 **1. Поставте застосунок «Українізатор 3DS».**
 
-Через [Universal-Updater](https://github.com/Universal-Team/Universal-Updater) — нічого додавати не треба, застосунок лежить в Universal-DB, його основному магазині:
+Найпростіше — прямо з консолі, через [Universal-Updater](https://github.com/Universal-Team/Universal-Updater): він сам завантажить і встановить CIA застосунку. Нічого додавати не треба, «Українізатор 3DS/2DS» є в Universal-DB, його основному магазині:
 
 1. Відкрийте Universal-Updater і знайдіть **Українізатор 3DS/2DS** — лупою в лівій панелі нижнього екрана, введіть «Українізатор».
 2. Відкрийте другу іконку згори — «Доступні для завантаження» — і виберіть `3ds-ua-installer-<версія>.cia`.
-3. Дочекайтеся, поки запис зникне з черги (третя іконка згори).
+3. Дочекайтеся, поки запис зникне з черги (третя іконка згори): CIA завантажено й встановлено, FBI не потрібен.
+
+<img src="assets/pictures/universal-updater-entry.png" width="250" alt="Universal-Updater: «Українізатор 3DS/2DS» в магазині Universal-DB, версія v2.5.0, на іконці зелена стрілка оновлення">
 
 Без Universal-Updater: візьміть `3ds-ua-installer-<версія>.cia` з [Releases](../../releases), скопіюйте на SD-карту й встановіть через FBI.
 
@@ -199,11 +201,13 @@ No Luma3DS yet? Follow [3ds.hacks.guide](https://3ds.hacks.guide/) first — the
 
 **1. Install the «Українізатор 3DS» app.**
 
-With [Universal-Updater](https://github.com/Universal-Team/Universal-Updater) — nothing to add, the app is in Universal-DB, its main store:
+The easiest way is right on the console, with [Universal-Updater](https://github.com/Universal-Team/Universal-Updater): it downloads and installs the app's CIA for you. Nothing to add, «Українізатор 3DS/2DS» is in Universal-DB, its main store:
 
 1. Open Universal-Updater and find **Українізатор 3DS/2DS** — the magnifier in the bottom screen's left sidebar, type «Українізатор».
 2. Open the second icon down — the downloads tab — and pick `3ds-ua-installer-<version>.cia`.
-3. Wait until the entry leaves the queue (third icon down).
+3. Wait until the entry leaves the queue (third icon down): the CIA is downloaded and installed, no FBI needed.
+
+<img src="assets/pictures/universal-updater-entry.png" width="250" alt="Universal-Updater: «Українізатор 3DS/2DS» in the Universal-DB store, version v2.5.0, with the green update arrow on the icon">
 
 Without Universal-Updater: grab `3ds-ua-installer-<version>.cia` from [Releases](../../releases), copy it to the SD card and install it with FBI.
 
